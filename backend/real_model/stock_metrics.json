@@ -1,0 +1,17 @@
+{
+  "metrics": {
+    "logistic_regression": {
+      "accuracy": 0.5155,
+      "f1_score": 0.513
+    },
+    "random_forest": {
+      "accuracy": 0.5322,
+      "f1_score": 0.5141
+    },
+    "svm": {
+      "accuracy": 0.5348,
+      "f1_score": 0.5219
+    }
+  },
+  "best_model": "svm"
+}

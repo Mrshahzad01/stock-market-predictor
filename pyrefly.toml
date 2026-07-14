@@ -1,0 +1,16 @@
+# Pyrefly configuration for Market Sentinel
+# Pyrefly is set to "basic" preset to avoid false positives on class methods
+# analyzed in isolation (virtual inmemory files) by the VS Code extension.
+
+preset = "basic"
+
+# Tell Pyrefly where the Python source files are
+project-includes = ["backend"]
+
+# Exclude non-Python directories
+project-excludes = [
+  "**/__pycache__/**",
+  "**/models/**",
+  "**/real_model/**",
+  "**/*.joblib",
+]
