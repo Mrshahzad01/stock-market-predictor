@@ -92,3 +92,4 @@ market_sentinel/
 - Crypto (Binance) side of the notebook is ready to train the same way, but
   isn't wired into the API yet — see the `real_model_crypto/` note in Section 3.
 
+# stock-market-predictor
